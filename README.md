@@ -1,0 +1,1 @@
+A CCTV-based face recognition attendance system built using OpenCV and FaceNet model for automated attendance tracking.
