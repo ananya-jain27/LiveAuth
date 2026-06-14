@@ -1,0 +1,26 @@
+
+# Dataset folders
+input/
+output/
+
+# CSV files containing data
+*.csv
+
+# Trained models
+prebuilt_models/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
